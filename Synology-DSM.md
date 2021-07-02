@@ -54,3 +54,11 @@
 ## Summary
 1. Double check all the settings
 0. Click `Done` and let the container start.
+
+# Updating to newer version
+
+1. Open Docker application
+0. Go to the Container tab
+0. Stop the current airdcpp container
+0. Follow the guide above but name the container differently than before
+0. When you have validated that the new container works you can delete the old container.
