@@ -16,6 +16,7 @@
 1. Check `Enable auto-restart`
 0. Check `Create shortcut on desktop`, select `Web page`, add `:5601` to the end of the URL.
    This number is the same as the HTTPS port below, default 5601.
+   Or change to `http://` and `:5600` to use HTTP.
 
 ### Volume
 1. Add Download folder and set `Mount path` to `/Downloads`
