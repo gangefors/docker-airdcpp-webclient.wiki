@@ -38,7 +38,7 @@
 |5600|5600|TCP|
 |5601|5601|TCP|
 
-> See README.md for more information on the ports.
+> See [README.md] for more information on the ports.
 
 ### Links
 1. No changes needed
@@ -56,3 +56,4 @@
 
 
 [1] https://mariushosting.com/synology-how-to-find-uid-userid-and-gid-groupid/
+[README.md] https://github.com/gangefors/docker-airdcpp-webclient/blob/master/README.md
