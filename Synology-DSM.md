@@ -45,7 +45,7 @@
 
 ### Environment
 1. `Add` two new variables
-0. `PUID` = `<your user id>` [ref](https://mariushosting.com/synology-how-to-find-uid-userid-and-gid-groupid/)
+0. `PUID` = `<your user id>` [how to](https://mariushosting.com/synology-how-to-find-uid-userid-and-gid-groupid/)
 0. `PGID` = `100` This is the users group.
 
 ## Click Apply and Next
