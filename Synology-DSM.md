@@ -55,5 +55,5 @@
 0. Click `Done` and let the container start.
 
 
-[1] https://mariushosting.com/synology-how-to-find-uid-userid-and-gid-groupid/
-[README.md] https://github.com/gangefors/docker-airdcpp-webclient/blob/master/README.md
+[1](https://mariushosting.com/synology-how-to-find-uid-userid-and-gid-groupid/)
+[README.md](https://github.com/gangefors/docker-airdcpp-webclient/blob/master/README.md)
