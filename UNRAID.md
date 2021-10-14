@@ -47,4 +47,4 @@
 
           Key: GUID
           Value: 100
-0. Click `Apply` to save the settings.
+0. Click `Apply` to save the settings and start the container.
