@@ -7,6 +7,7 @@
 0. Name: `airdcpp`
 0. Repository: `gangefors/airdcpp-webclient`
 0. Extra Parameters: `--user 99:100` or any other UID:GID you want to run the container as.
+   If you don't see this Label you need to click `BASIC VIEW` in the top right corner.
 0. Click `Add another Path, Port, Variable, Label or Device` for each subitem.
    Labels not listed below should use default value.
    1. Path
