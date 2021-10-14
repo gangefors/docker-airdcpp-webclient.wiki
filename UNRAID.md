@@ -1,9 +1,12 @@
 # Set up AirDC++ Web Client on UNRAID
 
 1. Create `/mnt/user/appdata/airdcpp/` directory.
-0. Go to the `Docker` tab and click `Add Container`.
+0. Go to the `Docker` tab.
+0. Click `Add Container` and then click on `BASIC VIEW` in the top right corner.
+   Now it's time to configure the container.
 0. Name: `airdcpp`
 0. Repository: `gangefors/airdcpp-webclient`
+0. Extra Parameters: `--user 99:100` or any other UID:GID you want to run the container as.
 0. Click `Add another Path, Port, Variable, Label or Device` for each subitem.
    Labels not listed below should use default value.
    1. Path
@@ -21,11 +24,11 @@
    0. Port
 
           Container Port: 5600
-          Host Port: 8080
+          Host Port: 5600
    0. Port
 
           Container Port: 5601
-          Host Port: 8081
+          Host Port: 5601
    0. Port
 
           Container Port: 21248
@@ -39,12 +42,4 @@
 
           Container Port: 21249
           Host Port: 21249
-   0. Variable
-
-          Key: PUID
-          Value: 1000
-   0. Variable
-
-          Key: GUID
-          Value: 100
 0. Click `Apply` to save the settings and start the container.
