@@ -1,6 +1,6 @@
 # Set up AirDC++ Web Client on UNRAID
 
-1. Create `/mnt/user/appdata/airdcpp/` directory.
+1. Create directory `/mnt/user/appdata/airdcpp/`.
 0. Go to the `Docker` tab.
 0. Click `Add Container` and select the `airdcpp` template from the dropdown list.
 0. Customize any value to your own liking.
