@@ -26,6 +26,6 @@
 
    * `Scaling/Upgrade Policy`
 
-      Kill existing pods before creating new ones
+      _Kill existing pods before creating new ones_
 
 3. Finish the wizard and the application should launch.
