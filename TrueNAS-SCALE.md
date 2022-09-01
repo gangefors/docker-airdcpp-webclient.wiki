@@ -9,8 +9,8 @@
 
    4. `Container Environment Variables`
 
-      - **PUID:** Numeric ID of the user that should own the files
-      - **PGID:** Numeric ID of the group that should own the files
+      - **PUID:** 1000 (or the UID you want as file owner)
+      - **PGID:** 1000 (or the GID you want as file owner)
 
    6. `Port Forwarding`
 
