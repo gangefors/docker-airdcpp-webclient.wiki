@@ -28,4 +28,4 @@
 
       _Kill existing pods before creating new ones_
 
-3. Finish the wizard and the application should launch.
+3. Finish the wizard and the application should be accessible on http://<nas_ip>:15600/
