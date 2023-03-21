@@ -9,16 +9,16 @@
 
    * `Container Environment Variables`
 
-      - **PUID:** 1000 (or the UID you want as file owner)
-      - **PGID:** 1000 (or the GID you want as file owner)
+      - **PUID:** `1000` (or the UID you want as file owner)
+      - **PGID:** `1000` (or the GID you want as file owner)
 
    * `Port Forwarding`
 
-      - 21248:21248/tcp (TCP_PORT)
-      - 21248:21248/udp (UDP_PORT)
-      - 21249:21249/tcp (TLS_PORT)
-      - 5600:15600/tcp (HTTP)
-      - 5601:15601/tcp (HTTPS, optional)
+      - `21248:21248/tcp` (TCP_PORT)
+      - `21248:21248/udp` (UDP_PORT)
+      - `21249:21249/tcp` (TLS_PORT)
+      - `5600:15600/tcp` (HTTP)
+      - `5601:15601/tcp` (HTTPS, optional)
 
    * `Storage`
 
