@@ -1,3 +1,6 @@
+> If you have issues on unRAID, ask for help in the unRAID forum, I cant help you.
+> https://forums.unraid.net/
+
 # Set up AirDC++ Web Client on UNRAID
 
 1. Create directory `/mnt/user/appdata/airdcpp/`.
